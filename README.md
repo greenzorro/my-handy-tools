@@ -182,6 +182,14 @@ Text editor.
 winget install SublimeHQ.SublimeText.4
 ```
 
+**LibreOffice**
+
+Free and open-source office suite, alternative to Microsoft Office.
+
+```powershell
+winget install TheDocumentFoundation.LibreOffice
+```
+
 **GIMP 3.0**
 
 Lightweight image processing, free alternative to Photoshop. Complete basic features, fast startup, convenient for quick tasks like resizing. Can change tool shortcuts to Photoshop style.
@@ -383,6 +391,14 @@ Text editor.
 
 ```bash
 brew install --cask sublime-text
+```
+
+**libreoffice**
+
+Free and open-source office suite, alternative to Microsoft Office.
+
+```bash
+brew install --cask libreoffice
 ```
 
 **gimp**
