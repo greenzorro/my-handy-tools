@@ -62,7 +62,7 @@ $AppList = @(
     @{ Type="Winget"; Id="TheDocumentFoundation.LibreOffice"; Name="LibreOffice"; Desc="Free and open-source office suite, alternative to Microsoft Office." },
     @{ Type="Winget"; Id="GIMP.GIMP.3"; Name="GIMP 3.0"; Desc="Lightweight image processing, free alternative to Photoshop. Complete basic features, fast startup, convenient for quick tasks like resizing. Can change tool shortcuts to Photoshop style." },
     @{ Type="Winget"; Id="Inkscape.Inkscape"; Name="Inkscape"; Desc="Vector graphics tool, free alternative to Illustrator. Opens .ai files with good fidelity, sufficient for downloading assets and saving as images." },
-    @{ Type="Winget"; Id="SaeraSoft.CaesiumImageCompressor"; Name="Caesium"; Desc="Image compression tool." },
+    @{ Type="Winget"; Id="SaeraSoft.CaesiumCLT"; Name="CaesiumCLT"; Desc="CLI image compression tool." },
     @{ Type="Manual"; Link="https://www.collageitfree.com/"; Name="Collagelt"; Desc="Collage tool for quickly creating photo walls and mood boards. Free version has watermark." }
 )
 

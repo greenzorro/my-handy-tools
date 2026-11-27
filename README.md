@@ -206,12 +206,12 @@ Vector graphics tool, free alternative to Illustrator. Opens .ai files with good
 winget install Inkscape.Inkscape
 ```
 
-**Caesium**
+**CaesiumCLT**
 
-Image compression tool.
+CLI image compression tool.
 
 ```powershell
-winget install SaeraSoft.CaesiumImageCompressor
+winget install SaeraSoft.CaesiumCLT
 ```
 
 **Collagelt**
@@ -417,11 +417,13 @@ Vector graphics tool, free alternative to Illustrator. Opens .ai files with good
 brew install --cask inkscape
 ```
 
-**caesium**
+**caesiumclt**
 
-Image compression tool.
+CLI image compression tool.
 
-> Manual install: [https://saerasoft.com/caesium/](https://saerasoft.com/caesium/)
+```bash
+brew install caesiumclt
+```
 
 **拼贴精灵3 精简版**
 
