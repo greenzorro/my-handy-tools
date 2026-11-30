@@ -1,6 +1,4 @@
 """
-File: readme_updater.py
-Project: my-handy-tools
 Created: 2025-12-08 10:10:49
 Author: Victor Cheng
 Email: hi@victor42.work
