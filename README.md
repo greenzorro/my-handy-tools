@@ -86,6 +86,14 @@ winget install SoftDeluxe.FreeDownloadManager
 
 ### Daily Use
 
+**Google Antigravity**
+
+AI agent.
+
+```powershell
+winget install Google.Antigravity
+```
+
 **Google Chrome**
 
 Browser.
@@ -93,6 +101,12 @@ Browser.
 ```powershell
 winget install Google.Chrome.EXE
 ```
+
+**agent-browser**
+
+Browser automation CLI for AI agents.
+
+> Manual install: [https://agent-browser.dev/introduction](https://agent-browser.dev/introduction)
 
 **Obsidian**
 
@@ -165,14 +179,6 @@ winget install Tencent.WeChat
 ```
 
 ### Production Tools
-
-**Google Antigravity**
-
-AI agent.
-
-```powershell
-winget install Google.Antigravity
-```
 
 **Sublime Text**
 
@@ -289,12 +295,28 @@ brew install --cask free-download-manager
 
 ### Daily Use
 
+**antigravity**
+
+AI agent.
+
+```bash
+brew install --cask antigravity
+```
+
 **google-chrome**
 
 Browser.
 
 ```bash
 brew install --cask google-chrome
+```
+
+**agent-browser**
+
+Browser automation CLI for AI agents.
+
+```bash
+brew install agent-browser
 ```
 
 **obsidian**
@@ -376,14 +398,6 @@ mas install 553245401
 ```
 
 ### Production Tools
-
-**antigravity**
-
-AI agent.
-
-```bash
-brew install --cask antigravity
-```
 
 **sublime-text**
 

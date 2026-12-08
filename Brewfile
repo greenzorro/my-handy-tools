@@ -30,7 +30,9 @@ cask "free-download-manager"  # Download manager tool.
 # ==========================================
 # 🌴 Daily Use
 # ==========================================
+cask "antigravity"  # AI agent.
 cask "google-chrome"  # Browser.
+brew "agent-browser"  # Browser automation CLI for AI agents.
 cask "obsidian"  # Notes and personal library.
 cask "wetype"  # Input Method.
 cask "kuaitie"  # Clipboard sync tool with mobile device support.
@@ -45,7 +47,6 @@ mas "Friendly Streaming", id: 553245401  # Invisible browser (borderless, shadow
 # ==========================================
 # ⚔️ Production Tools
 # ==========================================
-cask "antigravity"  # AI agent.
 cask "sublime-text"  # Text editor.
 cask "libreoffice"  # Free and open-source office suite, alternative to Microsoft Office.
 cask "gimp"  # Lightweight image processing, free alternative to Photoshop. Complete basic features, fast startup, convenient for quick tasks like resizing. Can change tool shortcuts to Photoshop style.

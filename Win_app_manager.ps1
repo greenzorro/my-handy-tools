@@ -42,7 +42,9 @@ $AppList = @(
     # Daily Use
     # ==========================================
     @{ Type="Title"; Name="Daily Use" },
+    @{ Type="Winget"; Id="Google.Antigravity"; Name="Google Antigravity"; Desc="AI agent." },
     @{ Type="Winget"; Id="Google.Chrome.EXE"; Name="Google Chrome"; Desc="Browser." },
+    @{ Type="Manual"; Link="https://agent-browser.dev/introduction"; Name="agent-browser"; Desc="Browser automation CLI for AI agents." },
     @{ Type="Winget"; Id="Obsidian.Obsidian"; Name="Obsidian"; Desc="Notes and personal library." },
     @{ Type="Winget"; Id="Tencent.WeType"; Name="Wechat Input Method"; Desc="Input Method" },
     @{ Type="Manual"; Link="https://kuaitie.cloud/"; Name="Kuaitie"; Desc="Clipboard sync tool with mobile device support." },
@@ -57,7 +59,6 @@ $AppList = @(
     # Production Tools
     # ==========================================
     @{ Type="Title"; Name="Production Tools" },
-    @{ Type="Winget"; Id="Google.Antigravity"; Name="Google Antigravity"; Desc="AI agent." },
     @{ Type="Winget"; Id="SublimeHQ.SublimeText.4"; Name="Sublime Text"; Desc="Text editor." },
     @{ Type="Winget"; Id="TheDocumentFoundation.LibreOffice"; Name="LibreOffice"; Desc="Free and open-source office suite, alternative to Microsoft Office." },
     @{ Type="Winget"; Id="GIMP.GIMP.3"; Name="GIMP 3.0"; Desc="Lightweight image processing, free alternative to Photoshop. Complete basic features, fast startup, convenient for quick tasks like resizing. Can change tool shortcuts to Photoshop style." },
