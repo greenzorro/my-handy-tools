@@ -76,12 +76,12 @@ File compression and extraction tool.
 winget install 7zip.7zip
 ```
 
-**Free Download Manager**
+**aria2**
 
-Download manager tool.
+CLI download manager with multi-connection acceleration and BitTorrent support.
 
 ```powershell
-winget install SoftDeluxe.FreeDownloadManager
+winget install aria2.aria2
 ```
 
 ### Daily Use
@@ -226,6 +226,14 @@ Collage tool for quickly creating photo walls and mood boards. Free version has 
 
 > Manual install: [https://www.collageitfree.com/](https://www.collageitfree.com/)
 
+**FFmpeg**
+
+CLI multimedia framework for audio and video processing.
+
+```powershell
+winget install Gyan.FFmpeg
+```
+
 
 ## Mac
 
@@ -285,12 +293,12 @@ P2P sync tool, no cloud storage.
 brew install --cask resilio-sync
 ```
 
-**free-download-manager**
+**aria2**
 
-Download manager tool.
+CLI download manager with multi-connection acceleration and BitTorrent support.
 
 ```bash
-brew install --cask free-download-manager
+brew install aria2
 ```
 
 ### Daily Use
@@ -445,6 +453,14 @@ CollageIt 3 Free - Collage tool for quickly creating photo walls and mood boards
 
 ```bash
 mas install 675540049
+```
+
+**ffmpeg**
+
+CLI multimedia framework for audio and video processing.
+
+```bash
+brew install ffmpeg
 ```
 
 

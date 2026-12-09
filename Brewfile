@@ -25,7 +25,7 @@ cask "raycast"  # Launcher that requires some habit change, but becomes a produc
 cask "appcleaner"  # Uninstaller and cleanup tool.
 cask "google-drive"  # Cloud drive and sync tool.
 cask "resilio-sync"  # P2P sync tool, no cloud storage.
-cask "free-download-manager"  # Download manager tool.
+brew "aria2"  # CLI download manager with multi-connection acceleration and BitTorrent support.
 
 # ==========================================
 # 🌴 Daily Use
@@ -53,3 +53,4 @@ cask "gimp"  # Lightweight image processing, free alternative to Photoshop. Comp
 cask "inkscape"  # Vector graphics tool, free alternative to Illustrator. Opens .ai files with good fidelity, sufficient for downloading assets and saving as images.
 brew "caesiumclt"  # CLI image compression tool.
 mas "拼贴精灵3 精简版", id: 675540049  # CollageIt 3 Free - Collage tool for quickly creating photo walls and mood boards. Free version has watermark.
+brew "ffmpeg"  # CLI multimedia framework for audio and video processing.

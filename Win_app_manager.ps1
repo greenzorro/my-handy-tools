@@ -36,7 +36,7 @@ $AppList = @(
     @{ Type="Winget"; Id="Google.GoogleDrive"; Name="Google Drive"; Desc="Cloud drive and sync tool." },
     @{ Type="Manual"; Link="https://www.resilio.com/sync/"; Name="Resilio Sync"; Desc="P2P sync tool, no cloud storage." },
     @{ Type="Winget"; Id="7zip.7zip"; Name="7-Zip"; Desc="File compression and extraction tool." },
-    @{ Type="Winget"; Id="SoftDeluxe.FreeDownloadManager"; Name="Free Download Manager"; Desc="Download manager tool." },
+    @{ Type="Winget"; Id="aria2.aria2"; Name="aria2"; Desc="CLI download manager with multi-connection acceleration and BitTorrent support." },
 
     # ==========================================
     # Daily Use
@@ -64,7 +64,8 @@ $AppList = @(
     @{ Type="Winget"; Id="GIMP.GIMP.3"; Name="GIMP 3.0"; Desc="Lightweight image processing, free alternative to Photoshop. Complete basic features, fast startup, convenient for quick tasks like resizing. Can change tool shortcuts to Photoshop style." },
     @{ Type="Winget"; Id="Inkscape.Inkscape"; Name="Inkscape"; Desc="Vector graphics tool, free alternative to Illustrator. Opens .ai files with good fidelity, sufficient for downloading assets and saving as images." },
     @{ Type="Winget"; Id="SaeraSoft.CaesiumCLT"; Name="CaesiumCLT"; Desc="CLI image compression tool." },
-    @{ Type="Manual"; Link="https://www.collageitfree.com/"; Name="Collagelt"; Desc="Collage tool for quickly creating photo walls and mood boards. Free version has watermark." }
+    @{ Type="Manual"; Link="https://www.collageitfree.com/"; Name="Collagelt"; Desc="Collage tool for quickly creating photo walls and mood boards. Free version has watermark." },
+    @{ Type="Winget"; Id="Gyan.FFmpeg"; Name="FFmpeg"; Desc="CLI multimedia framework for audio and video processing." }
 )
 
 # 4. Core Functions
